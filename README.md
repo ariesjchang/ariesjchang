@@ -6,9 +6,6 @@ At EAB, I build production AI workflows, multi-tenant platforms, and event-drive
 
 [Website](https://ariesjchang.com) · [LinkedIn](https://www.linkedin.com/in/ariesjchang/) · [Resume](https://ariesjchang.com/Resume.pdf)
 
-## What I'm building
-
-**AI Investment Research Platform** — a personal project that turns research into a searchable knowledge base and supports evidence-grounded analysis. It combines hybrid retrieval and reranking, a streaming tool-calling agent, multi-model critique, citation and figure validation, and evaluation harnesses for retrieval and LLM quality.
 
 ## Engineering focus
 
